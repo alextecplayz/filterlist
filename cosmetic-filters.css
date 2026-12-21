@@ -1,2 +1,2 @@
-/* .css file, but it's uBlock Origin filters. A test for BlockAds to see if it can retrieve this file. */
-github.com#$#.p-responsive.footer {visibility: hidden !important;}
+/* very weird way to handle stuff for cosmetic filtering in BlockAds. */
+github.com##footer
